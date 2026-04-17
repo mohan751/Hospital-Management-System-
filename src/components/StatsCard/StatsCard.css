@@ -1,0 +1,43 @@
+.statscard {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 2;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+.purple { background: #6c5ce7; }
+.orange { background: #fd7e14; }
+.green  { background: #28a745; }
+.blue   { background: #007bff; }
+
+.Charts{
+    display: flex ;
+
+
+}
+
+.barchart {
+  width: 700px;
+  margin-top: 30px;
+  background: rgb(224, 225, 230);
+  padding: 10px;
+  border-radius: 10px;
+}   
+
+.piechart{
+    background: rgb(224, 225, 230);
+    width: 500px;
+    height: 300px;
+    margin-top: 30px;
+    margin-left: 100px;
+    padding: 20px;
+}
